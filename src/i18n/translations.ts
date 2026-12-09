@@ -14,11 +14,11 @@ export const translations = {
     langSwitchToEn: 'Switch to English',
     langSwitchToDe: 'Switch to German',
 
-    heroEyebrow: '// Software Engineer & DevOps',
+    heroEyebrow: '// DevOps · Kubernetes · MLOps',
     heroTitle: 'Herbert Nikolajewski',
     heroTagline: 'Software and the infrastructure it runs on.',
     heroSummary:
-      'Full-stack with a DevOps focus. Based in Regensburg. Since 2020 I build distributed systems — first client-facing web platforms on Node.js, now self-hosted Hetzner infrastructure running 200+ sites and a GPU LLM server. Recent migration cut cloud spend by 90%+.',
+      'DevOps with a Kubernetes and MLOps focus. Based in Regensburg. Since 2020 I build distributed systems — first client-facing web platforms on Node.js, now self-hosted Hetzner infrastructure running 200+ sites and a GPU LLM server. Recent migration cut cloud spend by 90%+.',
     heroCtaExperience: 'View experience',
     heroCtaContact: 'Get in touch',
 
@@ -112,12 +112,12 @@ export const translations = {
     langSwitchToEn: 'Auf Englisch wechseln',
     langSwitchToDe: 'Auf Deutsch wechseln',
 
-    heroEyebrow: '// Software Engineer & DevOps',
+    heroEyebrow: '// DevOps · Kubernetes · MLOps',
     heroTitle: 'Herbert Nikolajewski',
     heroTagline:
       'Software und die Infrastruktur, auf der sie läuft.',
     heroSummary:
-      'Full-Stack mit DevOps-Schwerpunkt. Sitz in Regensburg. Seit 2020 baue ich verteilte Systeme — zuerst klient-orientierte Web-Plattformen auf Node.js, heute selbstgehostete Hetzner-Infrastruktur für 200+ Sites und einen GPU-LLM-Server. Letzte Migration senkte Cloud-Ausgaben um 90%+.',
+      'DevOps mit Fokus auf Kubernetes und MLOps. Sitz in Regensburg. Seit 2020 baue ich verteilte Systeme — zuerst klient-orientierte Web-Plattformen auf Node.js, heute selbstgehostete Hetzner-Infrastruktur für 200+ Sites und einen GPU-LLM-Server. Letzte Migration senkte Cloud-Ausgaben um 90%+.',
     heroCtaExperience: 'Werdegang ansehen',
     heroCtaContact: 'Kontakt aufnehmen',
 
