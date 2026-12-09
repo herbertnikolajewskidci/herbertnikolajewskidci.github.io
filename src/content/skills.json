@@ -41,7 +41,7 @@
       "category": "Databases",
       "items": [
         { "name": "MongoDB", "level": "production" },
-        { "name": "PostgreSQL", "level": "production" },
+        { "name": "PostgreSQL", "level": "experimental" },
         { "name": "MySQL", "level": "production" }
       ]
     },

@@ -8,7 +8,7 @@ export const AUTHOR = {
   role: 'Software Engineer & DevOps',
   email: 'herbert.nikolajewski@ikmail.com',
   location: 'Regensburg, Germany · Remote/Hybrid',
-  availability: 'Open for full-stack and DevOps roles from August 2026.',
+  availability: 'Open for DevOps and full-stack roles — available immediately.',
 };
 
 export const SOCIAL_LINKS = {
