@@ -66,7 +66,7 @@ export const translations = {
     contactEyebrow: '// Contact',
     contactHeading: "Let's build something solid.",
     contactAvailability:
-      'Open for full-stack and DevOps roles from August 2026.',
+      'Open for DevOps and full-stack roles — available immediately.',
     contactLeadPart2:
       'If you need someone who can ship software and keep the infrastructure running, let\u2019s talk.',
     contactCopy: 'Copy',
@@ -165,7 +165,7 @@ export const translations = {
     contactEyebrow: '// Kontakt',
     contactHeading: 'Lass uns etwas Solides bauen.',
     contactAvailability:
-      'Offen für Full-Stack- und DevOps-Rollen ab August 2026.',
+      'Offen für DevOps- und Full-Stack-Rollen — sofort verfügbar.',
     contactLeadPart2:
       'Wenn du jemanden brauchst, der Software ausliefert und die Infrastruktur am Laufen hält, lass uns reden.',
     contactCopy: 'Kopieren',
